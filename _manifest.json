@@ -1,0 +1,63 @@
+{
+  "manifest_version": 2,
+  "id": "hhjju.maibot-antigravity",
+  "version": "0.1.0",
+  "name": "MaiBot Agy（反重力額度）",
+  "description": "用 Google 帳號登入 Antigravity，把它的 Gemini / Claude 額度當成 MaiBot 的 LLM Provider，不需要 API Key。",
+  "author": {
+    "name": "adp",
+    "url": "https://github.com/sunfish1728"
+  },
+  "license": "MIT",
+  "urls": {
+    "repository": "https://github.com/sunfish1728/maibot-antigravity",
+    "homepage": "https://github.com/sunfish1728/maibot-antigravity",
+    "documentation": "https://github.com/sunfish1728/maibot-antigravity/blob/main/README.md",
+    "issues": "https://github.com/sunfish1728/maibot-antigravity/issues"
+  },
+  "host_application": {
+    "min_version": "1.4.0",
+    "max_version": "1.4.99"
+  },
+  "sdk": {
+    "min_version": "2.19.0",
+    "max_version": "2.99.99"
+  },
+  "plugin_type": "provider",
+  "display": {
+    "icon": {
+      "type": "emoji",
+      "value": "🪐",
+      "fallback": "rocket"
+    }
+  },
+  "dependencies": [
+    {
+      "type": "python_package",
+      "name": "httpx",
+      "version_spec": ">=0.24.0"
+    },
+    {
+      "type": "python_package",
+      "name": "tomlkit",
+      "version_spec": ">=0.11"
+    }
+  ],
+  "capabilities": [
+    "send.text"
+  ],
+  "llm_providers": [
+    {
+      "client_type": "antigravity",
+      "name": "Antigravity（反重力）",
+      "description": "Google 帳號登入，使用 Antigravity 額度（Gemini / Claude）。",
+      "version": "0.1.0"
+    }
+  ],
+  "i18n": {
+    "default_locale": "zh-TW",
+    "supported_locales": [
+      "zh-TW"
+    ]
+  }
+}

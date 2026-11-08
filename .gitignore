@@ -1,0 +1,20 @@
+# 帳號權杖：絕對不要提交
+account.json
+account.json.tmp-*
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# 編輯器 / 系統
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 執行時設定
+config.toml
