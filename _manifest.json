@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "id": "hhjju.maibot-antigravity",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "name": "MaiBot Agy（反重力額度）",
   "description": "用 Google 帳號登入 Antigravity，把它的 Gemini / Claude 額度當成 MaiBot 的 LLM Provider，不需要 API Key。",
   "author": {
@@ -51,7 +51,7 @@
       "client_type": "antigravity",
       "name": "Antigravity（反重力）",
       "description": "Google 帳號登入，使用 Antigravity 額度（Gemini / Claude）。",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ],
   "i18n": {

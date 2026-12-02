@@ -244,6 +244,7 @@ class AgyPlugin(MaiBotPlugin):
             models=selected,
             base_url=self.endpoint,
             timeout=self.cfg.advanced.timeout,
+            catalog=sync.find_model_catalog(path),
         )
         logger.info("模型同步結果：%s", {k: v for k, v in stats.items() if k != "skipped"})
         return stats

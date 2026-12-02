@@ -6,7 +6,7 @@ OAuth client 為 Antigravity 桌面應用程式公開的 installed-app client，
 
 from __future__ import annotations
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 PLUGIN_ID = "hhjju.maibot-antigravity"
 CLIENT_TYPE = "antigravity"

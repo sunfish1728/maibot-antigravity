@@ -9,7 +9,7 @@
 ## 功能
 
 - 設定頁按一下就能登入，也可以私聊 `/agy login`
-- 登入、插件載入、儲存設定時會自動把模型同步到 `model_config.toml`（`agy-` 開頭），不動你的任務分配
+- 登入、插件載入、儲存設定時會自動把模型同步進 MaiBot 的模型庫（`agy-` 開頭），不動你的任務分配。新版 MaiBot 寫 `host/model_catalog.toml`，舊版寫 `model_config.toml`
 - 支援 Gemini、Claude、工具呼叫、思考、圖片輸入
 - 額度用完（429）直接報錯，交給 MaiBot 換下一個模型
 - 同時最多 2 個請求，每次送出前隨機等 0.3–1.5 秒，進階設定可以調
@@ -93,7 +93,7 @@ Gemini 共用一份額度，Claude 和 GPT-OSS 共用另一份。
 
 - 權杖明文存在 `data/plugins/hhjju.maibot-antigravity/account.json`，**不要外流、不要提交到 Git**
 - 指令和日誌裡的信箱會遮掉，日誌不記權杖
-- 同步前會把 `model_config.toml` 備份到 `config/old/`（留最近 10 份）
+- 同步前會把要改的檔案備份到 `config/old/`（留最近 10 份）
 
 ## 開發
 
